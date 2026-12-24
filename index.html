@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipkart | Login</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <header class="auth-header"><a class="logo" href="index.html">Flipkart <small>Explore Plus ✦</small></a></header>
+  <main class="auth-page">
+    <section class="auth-card">
+      <div class="auth-side">
+        <h1>Login</h1>
+        <p>Get access to your Orders, Wishlist and Recommendations</p>
+        <div class="bag" aria-hidden="true">F</div>
+      </div>
+      <div class="auth-form-area">
+        <input type="radio" name="account" id="login-choice" checked>
+        <input type="radio" name="account" id="signup-choice">
+        <div class="account-tabs">
+          <label for="login-choice">Login</label>
+          <label for="signup-choice">Sign up</label>
+        </div>
+        <form class="login-form" action="home.html">
+          <label for="login-id">Email address or mobile number</label>
+          <input id="login-id" name="id" type="text" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" required>
+          <p class="policy">By continuing, you agree to Flipkart's Terms of Use and Privacy Policy.</p>
+          <button type="submit">Login</button>
+          <label class="switch-link" for="signup-choice">New to Flipkart? Create an account</label>
+        </form>
+        <form class="signup-form" action="home.html">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required>
+          <label for="signup-id">Email address or mobile number</label>
+          <input id="signup-id" name="id" type="text" required>
+          <label for="signup-password">Create password</label>
+          <input id="signup-password" name="password" type="password" minlength="6" required>
+          <p class="policy">By continuing, you agree to Flipkart's Terms of Use and Privacy Policy.</p>
+          <button type="submit">Continue</button>
+          <label class="switch-link" for="login-choice">Existing user? Log in</label>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
